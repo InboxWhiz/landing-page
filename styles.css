@@ -397,7 +397,7 @@ main {
 .feature-icon-wrapper {
     width: 64px;
     height: 64px;
-    background: linear-gradient(135deg, #233b86 0%, #4a69c7 100%);
+    background: var(--primary);
     border-radius: var(--radius-sm);
     display: flex;
     align-items: center;
@@ -406,7 +406,9 @@ main {
 }
 
 .feature-icon {
-    font-size: 2rem;
+    width: 30px;
+    height: 30px;
+    color: #eef2fb;
 }
 
 .feature-icon-img {
@@ -577,6 +579,13 @@ main {
 
 .footer-links a:hover {
     color: white;
+}
+
+.footer-heart {
+    width: 0.9em;
+    height: 0.9em;
+    vertical-align: -0.1em;
+    color: #e25563;
 }
 
 .footer-copyright {
